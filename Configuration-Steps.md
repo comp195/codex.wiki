@@ -68,6 +68,8 @@ server {
 
     # Index - What file should be sent if none is specified?
     index index.html;
+
+    # Listen - What ports (IPv4 and IPv6) should the server listen on?
     listen 80;
     listen [::]:80 default_server;
 
@@ -84,7 +86,7 @@ server {
     }
 }
 
-***
+}
 
 * Cd to sites-enabled directory
      *  cd /etc/nginx/sites-enabled/
