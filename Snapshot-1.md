@@ -14,9 +14,9 @@
 2. More research on deploying website with compiler
 
 ## Task to be completed for next snapshot
-1. Deploy the website with a compiler
-2. Try to compile some basic code using a webpage
-3. Research for the backend part of the application (multi-share server)
+1. Test Functionality of compiler with a Test Code
+2. Return output from compiler to webpage 
+3. Research on real time collaboration
 
 ## Challenges/Concerns
 1. The time difference
