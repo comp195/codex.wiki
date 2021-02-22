@@ -19,7 +19,7 @@
 3. Research on real time collaboration
 
 ## Challenges/Concerns
-1. The time difference
+1. Time difference between project members
 2. New topic so more deep research needed
 
 
