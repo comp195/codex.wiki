@@ -59,7 +59,7 @@
      *  sudo nano codex-website
 * Add these contents in the above file
 
-   server {
+    server {
     # Index - What file should be sent if none is specified?
     index index.html;
 
