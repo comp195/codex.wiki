@@ -7,11 +7,11 @@
 ## Completed Activities
 1. Install Nginx
 2. Setup/Deploy Webserver (accessible through public IP of the ec2 instance)
-3. Research about different compilers and their compatibility with node.js 
+3. Research about different compilers and how to deploy them with Web server
 
 ## Activities behind schedule
 1. Set up compiler on the instance
-2. More research about node.js
+2. More research on deploying website with compiler
 
 ## Task to be completed for next snapshot
 1. Deploy the website with a compiler
