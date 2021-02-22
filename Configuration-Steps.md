@@ -59,16 +59,8 @@
      *  sudo nano codex-website
 * Add these contents in the above file
 
-***
-
-server {
-    # Listen - What ports (IPv4 and IPv6) should the server listen on?
-    listen 80;
-    listen [::]:80 default_server;
-
-    server {
-    # Index - 
-    What file should be sent if none is specified?
+   server {
+    # Index - What file should be sent if none is specified?
     index index.html;
 
     # Listen - What ports (IPv4 and IPv6) should the server listen on?
@@ -85,7 +77,7 @@ server {
         # First attempt to serve request as file, then
         # as directory, then fall back to displaying a 404.
         try_files $uri $uri/ =404;
-    }
+    }}
 
 
 * Cd to sites-enabled directory
