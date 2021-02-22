@@ -1,4 +1,4 @@
-# Steps for Configuration of the system
+# Steps for Configuring the system
 
 ### Create a Key Pair
 * In EC2 Dashboard, under Network and Security choose Key Pair 
@@ -34,7 +34,7 @@
 * Proceed to Configure Security Group
      *  Choose Existing Security Group: codex-Securitygroup
 * Click on Launch
-o	Choose Existing Key Pair: codex.pem
+     *  Choose Existing Key Pair: codex.pem
 * Launch Instance
 
 ### SSH Connection to your Instance
@@ -59,6 +59,8 @@ o	Choose Existing Key Pair: codex.pem
      *  sudo nano codex-website
 * Add these contents in the above file
 
+***
+
 server {
     # Listen - What ports (IPv4 and IPv6) should the server listen on?
     listen 80;
@@ -79,6 +81,8 @@ server {
         try_files $uri $uri/ =404;
     }
 }
+
+***
 
 * Cd to sites-enabled directory
      *  cd /etc/nginx/sites-enabled/
