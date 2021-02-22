@@ -68,6 +68,8 @@ server {
 
     # Index - What file should be sent if none is specified?
     index index.html;
+    listen 80;
+    listen [::]:80 default_server;
 
     # Root - Where are the website files on disk?
     root /var/www/codex-website;
