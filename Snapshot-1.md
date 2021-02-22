@@ -1,6 +1,20 @@
-Welcome to the Spring 2021 Senior project CodeX Snapshot 1
+# Welcome to the Spring 2021 Senior project CodeX Snapshot 1
 
-Completed Activities 
+## Completed Activities
 1. Install Nginx
 2. Setup/Deploy Webserver (accessible through public IP of the ec2 instance)
-3. Install complier on the server 
+3. Research about different compilers and their compatibility with node.js 
+
+## Activities behind schedule
+1. Set up compiler on the instance
+2. More research about node.js
+
+## Task to be completed for next snapshot
+1. Deploy the website with a compiler
+2. Try to compile some basic code using a webpage
+3. Research for the backend part of the application (multi-share server)
+
+## Challenges/Concerns
+1. The time difference
+2. New topic so more deep research needed
+
