@@ -58,7 +58,7 @@
 * Create a new file 
      *  sudo nano codex-website
 * Add these contents in the above file
-'''
+```
    server {
     # Index - What file should be sent if none is specified?
     index index.html;
@@ -77,8 +77,9 @@
         # First attempt to serve request as file, then
         # as directory, then fall back to displaying a 404.
         try_files $uri $uri/ =404;
-    }}
-'''
+    }
+}
+```
 
 
 * Cd to sites-enabled directory
