@@ -1,7 +1,7 @@
 # Welcome to the Spring 2021 Senior project CodeX Snapshot 1
 
 ## Gantt Chart
-![GanttChart]([[https://github.com/comp195/spring-2021-final-project-codex/blob/main/Gantt%20Chart.png|alt=ganttchart]])
+![GanttChart]([[https://github.com/comp195/spring-2021-final-project-codex/blob/main/Gantt_Chart.png|alt=ganttchart]])
 
 ## Completed Activities
 1. Install Nginx
