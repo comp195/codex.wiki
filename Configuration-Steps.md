@@ -59,8 +59,9 @@ o	Choose Existing Key Pair: codex.pem
      *  sudo nano codex-website
 * Add these contents in the above file
 
+
 server {
-              # Listen - What ports (IPv4 and IPv6) should the server listen on?
+    # Listen - What ports (IPv4 and IPv6) should the server listen on?
     listen 80;
     listen [::]:80 default_server;
 
@@ -80,6 +81,7 @@ server {
         try_files $uri $uri/ =404;
     }
 }
+
 
 * Cd to sites-enabled directory
      *  cd /etc/nginx/sites-enabled/
