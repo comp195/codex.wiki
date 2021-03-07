@@ -5,10 +5,11 @@
 ![GanttChart2](https://github.com/comp195/spring-2021-final-project-codex/blob/main/Gantt2.png)
 
 ## Completed Activities
-1 - 3. Snapshot 1
-4. Installs compiler on the server
-5. Setup basic website through React (Test Variable)
-6. Set up local repos at each member's machines
+1. Install Nginx
+2. Setup/Deploy Webserver (accessible through public IP of the ec2 instance)
+3. Installs compiler on the server
+4. Setup basic website through React (Test Variable)
+5. Set up local repos at each member's machines
 
 ## Activities behind schedule
 1. Connecting compiler with the website (Node.js)
