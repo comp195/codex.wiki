@@ -1,8 +1,7 @@
 # Welcome to the Spring 2021 Senior project CodeX Snapshot 1
 
 ## Gantt Chart
-![GanttChart1](https://github.com/comp195/spring-2021-final-project-codex/blob/main/Gantt1.png)
-![GanttChart2](https://github.com/comp195/spring-2021-final-project-codex/blob/main/Gantt2.png)
+![GanttChart1](https://github.com/comp195/codex/blob/main/Charts/Gantt1.png)
 
 ## Completed Activities
 1. Install Nginx
@@ -16,7 +15,7 @@
 ## Task to be completed for next snapshot
 1. Test Functionality of compiler with a Test Code
 2. Return output from compiler to webpage 
-3. Research on real time collaboration
+3. Research on real-time collaboration
 
 ## Challenges/Concerns
 1. Time difference between project members
