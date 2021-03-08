@@ -6,13 +6,13 @@
 ## Completed Activities
 1. Install Nginx
 2. Setup/Deploy Webserver (accessible through public IP of the ec2 instance)
-3. Installs compiler on the server
-4. Setup basic website through React (Test Variable)
+3. Install compiler on the server
+4. Setup a basic website through React (Test Variable)
 5. Set up local repos at each member's machines
 
 ## Activities behind schedule
-1. Connecting compiler with the website (Node.js)
-2. React website
+1. Connecting compiler with the website (Node.js).
+2. React website. Need to make website take user output and output it to terminal and then send the code to parse.
 
 ## Task to be completed for next snapshot
 1. Produce output in the website (C language for now)
