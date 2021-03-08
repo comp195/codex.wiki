@@ -17,7 +17,7 @@
 
 ## Task to be completed for next snapshot
 1. Produce output in the website (C language for now)
-2. Implement the back-end system
+2. Start implementing the back-end system
 3. Research on real-time collaboration
 
 ## Challenges/Concerns
