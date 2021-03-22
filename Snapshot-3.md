@@ -4,7 +4,7 @@
 
 
 ## Completed Activities
-- 
+- Completed researching node js.
 
 
 ## Activities behind schedule
