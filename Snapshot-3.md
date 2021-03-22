@@ -5,7 +5,7 @@
 
 ## Completed Activities
 - Completed researching nodejs.
-- Finished setting up a sample nodejs repository to test code.
+- Finished setting up a sample nodejs repository to test code on user machines.
 
 
 ## Activities behind schedule
@@ -16,7 +16,9 @@
 ## Task to be completed for next snapshot
 - Taking user input and returning it to website.
 - Prepare a demo for professor.
+- Adding details to the website.
 - 
 
 ## Challenges/Concerns
 - A team member travelling internationally, and will not be available for some time.
+- Time Difference as members will now have be present in 3 different time zones.
