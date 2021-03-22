@@ -8,12 +8,12 @@
 
 
 ## Activities behind schedule
-- 
+- Producing output on website
 
 
 ## Task to be completed for next snapshot
-- 
+- Taking user input and returning it to website
 
 
 ## Challenges/Concerns
-- 
+- A team member travelling internationally, and will not be available for some time.
