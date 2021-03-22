@@ -17,7 +17,6 @@
 - Taking user input and returning it to website.
 - Prepare a demo for professor.
 - Adding details to the website.
-- 
 
 ## Challenges/Concerns
 - A team member travelling internationally, and will not be available for some time.
