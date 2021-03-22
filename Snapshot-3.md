@@ -4,16 +4,19 @@
 
 
 ## Completed Activities
-- Completed researching node js.
+- Completed researching nodejs.
+- Finished setting up a sample nodejs repository to test code.
 
 
 ## Activities behind schedule
-- Producing output on website
+- Producing output on website.
+- Implementing the backend System.
 
 
 ## Task to be completed for next snapshot
-- Taking user input and returning it to website
-
+- Taking user input and returning it to website.
+- Prepare a demo for professor.
+- 
 
 ## Challenges/Concerns
 - A team member travelling internationally, and will not be available for some time.
