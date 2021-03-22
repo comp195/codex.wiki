@@ -1,4 +1,4 @@
-# Welcome to the Spring 2021 Senior project CodeX Snapshot 1
+# Welcome to the Spring 2021 Senior project CodeX Snapshot 2
 
 ## Gantt Chart
 ![GanttChart2](https://github.com/comp195/codex/blob/main/Charts/Gantt2.png)
