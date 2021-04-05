@@ -1,7 +1,7 @@
 # Welcome to the Spring 2021 Senior project CodeX Snapshot 4
 
 ## Gantt Chart
-![GanttChart4](https://github.com/comp195/codex/blob/main/Charts/Gantt4.png)
+![GanttChart4](https://github.com/comp195/codex/blob/main/Charts/Gantt4.jpg)
 
 
 ## Completed Activities
