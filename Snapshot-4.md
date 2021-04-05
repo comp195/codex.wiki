@@ -7,19 +7,21 @@
 ## Completed Activities
 - Finished setting up server and client interaction. Code can now get passed from client to server.
 - Simple Compiled can now be displayed on website
+- Prepared a demo for professsor
 
 
 ## Activities behind schedule
-- Producing output on website.
-- Implementing the backend System.
+- Complex code where user input is needed cannot be implementd
+- Research on sockets to implement real time update.
+- Adding details to the website.
 
 
 ## Task to be completed for next snapshot
-- Taking user input and returning it to website.
-- Prepare a demo for professor.
-- Adding details to the website.
+- Displaying complex code on website
+- Adding details on website
+
 
 ## Challenges/Concerns
-- A team member travelling internationally, and will not be available for some time.
 - Time Difference as members will now have be present in 3 different time zones.
+- Implementing sockets is more complicated than we thought.
 
