@@ -1,7 +1,7 @@
 # Welcome to the Spring 2021 Senior project CodeX Snapshot 4
 
 ## Gantt Chart
-![GanttChart3](https://github.com/comp195/codex/blob/main/Charts/Gantt3.png)
+![GanttChart4](https://github.com/comp195/codex/blob/main/Charts/Gantt4.png)
 
 
 ## Completed Activities
@@ -11,7 +11,7 @@
 
 
 ## Activities behind schedule
-- Complex code where user input is needed cannot be implementd
+- Complex code where user input is needed cannot be implemented
 - Research on sockets to implement real time update.
 - Adding details to the website.
 
@@ -19,6 +19,7 @@
 ## Task to be completed for next snapshot
 - Displaying complex code on website
 - Adding details on website
+- Front-End
 
 
 ## Challenges/Concerns
