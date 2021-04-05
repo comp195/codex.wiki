@@ -6,7 +6,7 @@
 
 ## Completed Activities
 - Finished setting up server and client interaction. Code can now get passed from client to server.
-- Finished setting up a sample nodejs repository to test code on user machines.
+- Simple Compiled can now be displayed on website
 
 
 ## Activities behind schedule
